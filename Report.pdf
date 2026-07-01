@@ -1,0 +1,44 @@
+
+========================================================
+DATA ENGINEERING INTERNSHIP REPORT
+========================================================
+
+DATASET SUMMARY
+---------------
+Total Trains                 : 11113
+Unique Source Stations       : 921
+Unique Destination Stations  : 924
+
+MOST COMMON SOURCE STATION
+--------------------------
+CST-MUMBAI
+
+MOST COMMON DESTINATION STATION
+-------------------------------
+CST-MUMBAI
+
+DAY WITH MAXIMUM TRAINS
+-----------------------
+Friday
+
+DAY WITH MINIMUM TRAINS
+-----------------------
+Saturdayd
+
+KEY FINDINGS
+------------
+1. CST-MUMBAI is the busiest source station.
+2. CST-MUMBAI is also the busiest destination station.
+3. Railway traffic is concentrated around a few major stations.
+4. Weekend and weekday train operations differ across the week.
+
+RECOMMENDATIONS
+---------------
+1. Increase train frequency at busy stations.
+2. Optimize scheduling during peak traffic days.
+3. Monitor congestion at major junctions.
+4. Continue analysing operational trends for better planning.
+
+========================================================
+END OF REPORT
+========================================================
