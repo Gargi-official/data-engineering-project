@@ -1,9 +1,3 @@
-# Data Engineering Internship Task
-
-## Candidate
-
-Name: Your Name
-
 ## Project Description
 
 This project was completed as part of the Data Engineering Internship assessment.
@@ -30,9 +24,11 @@ Railway_info.csv
 
 ## Libraries Used
 
-- pandas
-- matplotlib
-- seaborn
+pandas
+numpy
+matplotlib
+seaborn
+plotly
 
 ---
 
